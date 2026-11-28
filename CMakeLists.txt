@@ -1,4 +1,4 @@
-CMAKE_MINIMUM_REQUIRED(VERSION 3.10)
+CMAKE_MINIMUM_REQUIRED(VERSION 3.5)
 PROJECT(cppuprofile)
 
 OPTION(PROFILE_ENABLED "Whether library performs profiling operations or does nothing" ON)
